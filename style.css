@@ -1,0 +1,71 @@
+@charset "utf-8";
+
+	body {
+		background-color: lightblue;
+}
+h1 {
+	color: darkviolet;
+	font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", "sans-serif";
+}
+img {
+	width: 300px;
+	border: 15px double black;
+	border-radius: 50%
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Impact, Haettenschweiler, "Franklin Gothic Bold", "Arial Black", "sans-serif";
+  color: var(--brown-base);
+  /* Prevents content from sitting underneath the fixed bar */
+  padding-top: 64px;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 0 24px;
+  background: linear-gradient(90deg, var(--purple-dark) 0%, white 100%);
+background-color: orange;
+  border-bottom: 3px solid var(--purple-accent);
+  z-index: 1000;
+}
+
+.nav-link {
+  color: darkviolet;
+  text-decoration: none;
+  font-size: 2.5rem;
+  font-weight: 600;
+  padding: 8px 16px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  background-color: transparent;
+  color: var(--purple-accent);
+  outline: none;
+}
+
+.content {
+  padding: 24px;
+}
+
+.projects-section {
+  margin-top: 800px;
+}
